@@ -1,0 +1,6 @@
+{
+  "name": "Ctrl+Me — Plataforma de Identidad Digital",
+  "description": "Plataforma educativa y de autoevaluación para entender, auditar y proteger tu huella e identidad digital en lectura fácil y accesible.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
